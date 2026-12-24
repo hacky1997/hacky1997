@@ -49,6 +49,18 @@ Some questions have more than one meaning. This paper proposes a way for a quest
 
 I also have an [open pull request to Ragas](https://github.com/vibrantlabsai/ragas/pull/2667) that adds two metrics for multi-turn conversations.
 
+## Can you use my code in your projects? 💻
+
+Yes, absolutely. Every project on this page is open source, and I won't mind if you make money from it 💰. Just keep the licence and copyright notice with the code.
+
+| Project | Licence |
+|---|---|
+| snapfix, Whose Emotion | MIT |
+| Refusal Is an Act | MIT for the code, CC BY 4.0 for the human annotations (please credit the source) |
+| Pramana, CenterDistill | Apache 2.0 |
+
+Datasets and models made by other people keep their own terms, and some don't allow commercial use. One example is the IL-TUR legal data used in Pramana, so check the project's README first. If one of my other repos has no licence file, ask me and I'll sort it out.
+
 ## Let's have a coffee ☕
 
 If you work on AI, or you're just starting, I'd like to hear what you're building. You don't need an agenda. If you want to collaborate on evaluation, AI judges or agents, or you've found a mistake in something I made, please write.
