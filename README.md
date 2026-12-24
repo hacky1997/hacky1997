@@ -7,49 +7,47 @@ The chart comes from [my study of AI refusals](https://github.com/hacky1997/Refu
 
 ## Who is Sayak?
 
-I'm a quality engineer who became an AI researcher. I have tested websites, banking software, government systems and now language models. The job has stayed the same: **find what breaks before people depend on it.**
+I'm an AI researcher and engineer. I build language-model systems, train and compare models, and study whether their results can be trusted. I'm doing my M.Tech at **IIIT Guwahati**, with one paper under review and one submitted.
 
-| Where | What I tested | What came of it |
-|---|---|---|
-| Security research | Web applications | Reported [CVE-2020-8825](https://github.com/hacky1997/CVE-2020-8825), a flaw in Vanilla Forums that let attackers plant scripts in a page |
-| TCS | Banking and financial software | Cut manual testing effort by 75% |
-| Deloitte USI | U.S. government systems | Halved production incidents in six months |
-| IIIT Guwahati (M.Tech, now) | Language models | Two papers with journals: one under review, one submitted |
+**What I work on**
 
-That history shapes how I work with AI. I ask what decision a number will support, then check whether the number deserves the trust.
+- **LLM evaluation:** AI judges, human annotation, and what a score really measures
+- **Retrieval and agents:** answers with sources, tool use, and protection against prompt attacks
+- **Language model research:** fine-tuning, post-training, and how models carry over to new data
+
+Before this I built test automation at TCS and Deloitte USI. It taught me to look for what breaks before people depend on it.
 
 ## Selected work
 
-### [Pramana](https://github.com/hacky1997/pramana): legal answers you can check
-A question-answering system for contracts and statutes that links each answer to its source passage. Searching within the named document put the right document first **93%** of the time, up from 61% with vector search alone, across 814 documents.<br>
-**The limit:** its yes/no answers match human labels only 69–74% of the time, so a person still needs to review them.
+### [Pramana](https://github.com/hacky1997/pramana): an AI agent for legal documents
+Answers questions about contracts and statutes, and links each answer to its source passage. I built the retrieval, the research agent, the guardrails and the evaluation.
+
+- Put the right document first **93%** of the time, up from 61% with vector search alone, across 814 documents
+- Blocked **95%** of 200 real prompt attacks
+- **The limit:** yes/no answers match human labels 69–74% of the time, so a person still needs to review them
+
+`LangGraph` `Chroma` `NeMo Guardrails` `FastAPI` `Langfuse`
+
+### [Refusal Is an Act, Not a Phrase](https://github.com/hacky1997/RefusalActNotPhrase): can AI judges be trusted?
+The study behind the chart. I ran **12 model checkpoints** from the Llama, Mistral and OLMo families on 2,267 prompts, then compared two AI judges with human reviewers. The judges agreed when a reply used a stock refusal phrase and often disagreed when it did not.
+
+*Submitted to Computational Linguistics.* `vLLM` `Transformers` `PyTorch`
 
 ### [Whose Emotion?](https://github.com/hacky1997/WhoseEmotionDoTextClassifiersRecover): when the "wrong" answer is human
-Emotion classifiers are scored against what the writer felt. Where human readers misjudged the writer, **62–93%** of classifier errors matched the readers' choice. Based on 1,740 training runs.<br>
-*Under review, IEEE Transactions on Affective Computing.*
+I trained five transformer models over **1,740 runs** and compared their mistakes with human readers. Where readers misjudged the writer, 62–93% of the models' errors matched the readers' choice.
 
-### [Refusal Is an Act, Not a Phrase](https://github.com/hacky1997/RefusalActNotPhrase): the study behind the chart
-Tests how far automatic labels can be trusted when comparing AI models, checked against 200 replies reviewed by two people.<br>
-*Submitted to Computational Linguistics.*
+*Under review, IEEE Transactions on Affective Computing.* `PyTorch` `Transformers` `PEFT`
 
-### [snapfix](https://github.com/hacky1997/snapfix): realistic test data, fewer privacy risks
-A Python package that captures a real object, removes sensitive fields by name and writes a reusable test fixture.<br>
-`pip install snapfix`
+**Also:** [snapfix](https://github.com/hacky1997/snapfix), a Python package that turns real objects into test data and removes sensitive fields by name. `pip install snapfix`
 
-## What you get when we work together
+## How I work
 
 1. **The answer first.** What it means for the decision, then the method.
 2. **A fair baseline.** If the simple approach wins, I say so.
 3. **The limits in writing.** Known failures sit beside the results.
 
-## Tools
-
-**AI and research:** Python, PyTorch, Hugging Face Transformers, LangGraph<br>
-**Engineering:** FastAPI, Docker, GitHub Actions, Jenkins<br>
-**Testing:** Java, Selenium, pytest
-
 ## Let's talk
 
-If you have an AI system and need to know whether it works, write to me.
+If you are building with AI and need to know whether it works, write to me.
 
-[LinkedIn](https://linkedin.com/in/sayak-naskar) · [Portfolio](https://hacky1997.github.io) · [sayaknaskar@gmail.com](mailto:sayaknaskar@gmail.com)
+[LinkedIn](https://linkedin.com/in/sayak-naskar) · [Portfolio](https://hacky1997.github.io) · [Hugging Face](https://huggingface.co/hacky1997) · [sayaknaskar@gmail.com](mailto:sayaknaskar@gmail.com)
