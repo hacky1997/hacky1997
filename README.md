@@ -55,9 +55,11 @@ Yes, absolutely. Every project on this page is open source, and I won't mind if 
 
 | Project | Licence |
 |---|---|
-| snapfix, Whose Emotion | MIT |
-| Refusal Is an Act | MIT for the code, CC BY 4.0 for the human annotations (please credit the source) |
-| Pramana, CenterDistill | Apache 2.0 |
+| [Refusal Is an Act, Not a Phrase](https://github.com/hacky1997/RefusalActNotPhrase) | MIT for the code, CC BY 4.0 for the human annotations |
+| [Whose Emotion Do Text Classifiers Recover?](https://github.com/hacky1997/WhoseEmotionDoTextClassifiersRecover) | MIT |
+| [CenterDistill](https://github.com/hacky1997/Centerdistill) | Apache 2.0 |
+| [Pramana](https://github.com/hacky1997/pramana) | Apache 2.0 |
+| [snapfix](https://github.com/hacky1997/snapfix) | MIT |
 
 Datasets and models made by other people keep their own terms, and some don't allow commercial use. One example is the IL-TUR legal data used in Pramana, so check the project's README first. If one of my other repos has no licence file, ask me and I'll sort it out.
 
