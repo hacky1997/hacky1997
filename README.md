@@ -49,9 +49,28 @@ Some questions have more than one meaning. This paper proposes a way for a quest
 
 I also have an [open pull request to Ragas](https://github.com/vibrantlabsai/ragas/pull/2667) that adds two metrics for multi-turn conversations.
 
+## More projects
+
+**AI**
+
+- **[Ambiguity-Aware Legal QA](https://github.com/hacky1997/Ambiguity-Aware-Legal-Question-Answering-System)**: question answering over Indian criminal law. When a question can be read in more than one way, it states its assumption, asks one question back or shows the alternatives.
+- **[EGAV](https://github.com/hacky1997/GNNDistill)**: a multilingual question-answering pipeline that checks and reranks candidate answers with an entity graph, and can hold back when it isn't sure.
+- **[AI Research Assistant](https://github.com/hacky1997/AIResearchAssistant)**: a set of agents that find papers, summarise them, look for research gaps and suggest journals.
+- **[CA Prompt Kit](https://github.com/hacky1997/CA-prompt-kit)**: a free prompt library for Indian chartered accountants, covering GST notices, tax return letters, client emails and audit checklists.
+- **[Gaonova](https://github.com/hacky1997/GaonovaAPP)**: an Android app for discovering regional Indian crafts and the stories behind them, using Gemini.
+
+**Software and security**
+
+- **[Voice Email for the Blind](https://github.com/hacky1997/voice-based-email-for-blind)**: an email client you use by voice, and my most starred project. I'm rewriting it, and the new version isn't ready to run yet.
+- **[Voice Notepad](https://github.com/hacky1997/Voice-Notepad)**: a desktop notepad you can dictate to.
+- **[E-commerce QA Framework](https://github.com/hacky1997/ecommerce-qa-framework)**: web and API test automation in Java, with Selenium, RestAssured and Docker.
+- **[CVE-2020-8825](https://github.com/hacky1997/CVE-2020-8825)**: a stored cross-site scripting flaw I reported in Vanilla Forums.
+
+[See all my repositories](https://github.com/hacky1997?tab=repositories&type=source)
+
 ## Can you use my code in your projects? 💻
 
-Yes, absolutely. Every project on this page is open source, and I won't mind if you make money from it 💰. Just keep the licence and copyright notice with the code.
+Yes, absolutely. My main projects are open source, and I won't mind if you make money from them 💰. Just keep the licence and copyright notice with the code.
 
 | Project | Licence |
 |---|---|
