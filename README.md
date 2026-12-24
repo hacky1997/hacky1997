@@ -5,18 +5,24 @@
 
 The chart comes from [my study of AI refusals](https://github.com/hacky1997/RefusalActNotPhrase). The model did not change. Only the way of counting did.
 
-My work is finding problems like this before someone makes a decision on the wrong number. I build AI systems, test them against simple baselines and human judgement, and say plainly what they can and cannot do.
+## Who is Sayak?
 
-My background is test automation at **TCS** and **Deloitte USI**. I am now an M.Tech researcher at **IIIT Guwahati**, working on language models and how to evaluate them.
+I'm a quality engineer who became an AI researcher. I have tested websites, banking software, government systems and now language models. The job has stayed the same: **find what breaks before people depend on it.**
+
+| Where | What I tested | What came of it |
+|---|---|---|
+| Security research | Web applications | Reported [CVE-2020-8825](https://github.com/hacky1997/CVE-2020-8825), a flaw in Vanilla Forums that let attackers plant scripts in a page |
+| TCS | Banking and financial software | Cut manual testing effort by 75% |
+| Deloitte USI | U.S. government systems | Halved production incidents in six months |
+| IIIT Guwahati (M.Tech, now) | Language models | Two papers with journals: one under review, one submitted |
+
+That history shapes how I work with AI. I ask what decision a number will support, then check whether the number deserves the trust.
 
 ## Selected work
 
 ### [Pramana](https://github.com/hacky1997/pramana): legal answers you can check
 A question-answering system for contracts and statutes that links each answer to its source passage. Searching within the named document put the right document first **93%** of the time, up from 61% with vector search alone, across 814 documents.<br>
 **The limit:** its yes/no answers match human labels only 69–74% of the time, so a person still needs to review them.
-
-### [AmbiGuard](https://github.com/hacky1997/ambiguard): can AI tell when a question is unclear?
-On the AmbigNQ benchmark, **no system I tested beat chance**, including GPT-4o-mini. Along the way I found two defects in my own published evaluation and [documented them](https://github.com/hacky1997/ambiguard#6-two-silent-bugs-in-the-underlying-research).
 
 ### [Whose Emotion?](https://github.com/hacky1997/WhoseEmotionDoTextClassifiersRecover): when the "wrong" answer is human
 Emotion classifiers are scored against what the writer felt. Where human readers misjudged the writer, **62–93%** of classifier errors matched the readers' choice. Based on 1,740 training runs.<br>
@@ -30,7 +36,7 @@ Tests how far automatic labels can be trusted when comparing AI models, checked 
 A Python package that captures a real object, removes sensitive fields by name and writes a reusable test fixture.<br>
 `pip install snapfix`
 
-## What you can expect from me
+## What you get when we work together
 
 1. **The answer first.** What it means for the decision, then the method.
 2. **A fair baseline.** If the simple approach wins, I say so.
