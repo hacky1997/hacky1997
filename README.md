@@ -1,13 +1,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Sayak Naskar. I measure what AI claims. One model, the same replies, and three grading methods give refusal rates of 1.5%, 37% and 75%.">
+  <img src="assets/hero-light.svg" width="100%" alt="Sayak Naskar. I measure what AI claims, starting with my own work. One model, the same replies, and three grading methods give refusal rates of 1.5%, 37% and 75%.">
 </picture>
 
 ## Who is Sayak?
 
-I'm an AI researcher and engineer, doing my M.Tech at **IIIT Guwahati**. I build language-model systems and study whether their scores can be trusted.
+Hi, I'm Sayak. I'm an AI researcher and engineer, doing my M.Tech at **IIIT Guwahati**. I build language-model systems and study whether their scores can be trusted.
 
-The chart above is from my latest study. The model gave the same replies each time. Only the grading method changed, and the refusal rate moved from 1.5% to 75%. If a team had to choose a model on that number, the grader would have made the choice for them.
+I started in test automation, at TCS and Deloitte USI. That work taught me to check before I believe, and to check my own work first. I'm still learning, and the results that surprised me have taught me the most.
+
+The chart above is one of them. The model gave the same replies each time. Only the grading method changed, and the refusal rate moved from 1.5% to 75%.
 
 **What I work on**
 
@@ -15,7 +17,11 @@ The chart above is from my latest study. The model gave the same replies each ti
 - **Retrieval and agents:** answers with sources, tool use, and defence against prompt attacks
 - **Language model research:** fine-tuning, post-training, and how models carry over to new data
 
-I came to AI from test automation at TCS and Deloitte USI.
+**What I try to hold on to**
+
+- Say what I found, including the parts that did not work
+- Share the code and data, so others can check me
+- Change my mind when the evidence does
 
 ## Research
 
@@ -59,13 +65,13 @@ A Python package that turns real objects into pytest fixtures and removes sensit
 ### Open source
 [Open pull request to Ragas](https://github.com/vibrantlabsai/ragas/pull/2667), adding two metrics for evaluating multi-turn conversations.
 
-## Work with me, or just have a coffee
+## Let's have a coffee
 
-I'd like to meet people working on AI, whether you are a student, a researcher or building a product. Good reasons to write:
+If you work on AI, or are just starting out, I'd be glad to hear from you. I learn a lot from other people's questions.
 
 - **Collaborate:** LLM evaluation, AI judges, human annotation, or agents that cite their sources
-- **Challenge my work:** you disagree with a result or got a different one
-- **Virtual coffee ☕:** no agenda needed, just tell me what you are working on
+- **Correct me:** if you find a mistake in my work, I'd like to know
+- **Virtual coffee ☕:** no agenda needed, tell me what you are working on
 
 **[Invite me for a coffee](mailto:sayaknaskar@gmail.com?subject=Coffee%20chat)** | **[Suggest a collaboration](mailto:sayaknaskar@gmail.com?subject=Collaboration)**
 
