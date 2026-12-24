@@ -59,8 +59,16 @@ A Python package that turns real objects into pytest fixtures and removes sensit
 ### Open source
 [Open pull request to Ragas](https://github.com/vibrantlabsai/ragas/pull/2667), adding two metrics for evaluating multi-turn conversations.
 
-## Contact
+## Work with me, or just have a coffee
 
-Working on AI and unsure whether the numbers hold up? Write to me: **sayaknaskar@gmail.com**
+I'd like to meet people working on AI, whether you are a student, a researcher or building a product. Good reasons to write:
 
-[LinkedIn](https://linkedin.com/in/sayak-naskar) | [Hugging Face](https://huggingface.co/hacky1997) | [Portfolio](https://hacky1997.github.io)
+- **Collaborate:** LLM evaluation, AI judges, human annotation, or agents that cite their sources
+- **Challenge my work:** you disagree with a result or got a different one
+- **Virtual coffee ☕:** no agenda needed, just tell me what you are working on
+
+**[Invite me for a coffee](mailto:sayaknaskar@gmail.com?subject=Coffee%20chat)** | **[Suggest a collaboration](mailto:sayaknaskar@gmail.com?subject=Collaboration)**
+
+[LinkedIn](https://linkedin.com/in/sayak-naskar) | [Hugging Face](https://huggingface.co/hacky1997) | [Portfolio](https://hacky1997.github.io) | sayaknaskar@gmail.com
+
+![Profile views](https://komarev.com/ghpvc/?username=hacky1997&style=flat-square&label=Profile+views&color=8a5a00)
